@@ -1,0 +1,221 @@
+.p_tb {
+   padding-block: 60px;
+}
+.p_tb-t {
+   padding-top: 60px;
+}
+.p_tb-b {
+   padding-bottom: 60px;
+}
+.m_tb {
+   margin-block: 60px;
+}
+.m_tb-t {
+   margin-top: 60px;
+}
+.m_tb-b {
+   margin-bottom: 60px;
+}
+
+.main-header.white-menu.fixed-header .header-upper {
+   background: #ffffff;
+}
+.main-header.white-menu.fixed-header .navbar-collapse > ul > li > a,
+.main-header.white-menu.fixed-header .navbar-collapse > ul > li > .dropdown-btn {
+   color: #000000;
+}
+.header-one .header-upper {
+   background: linear-gradient(180deg, rgba(2, 0, 50, 0.5) 0%, rgba(2, 0, 50, 0.07) 100%);
+}
+.header-inner .logo img {
+   height: 80px;
+   width: auto;
+   object-fit: contain;
+}
+.main-menu .mobile-logo img {
+   height: 60px;
+   width: auto;
+   object-fit: contain;
+}
+.main-header.white-menu.fixed-header .main-menu .navbar-header .navbar-toggle .icon-bar {
+   background-color: var(--ridda-secondary-color);
+}
+.enquiry  button.theme-btn:hover,
+.main-header.white-menu.fixed-header  a.theme-btn:hover{
+   background-color: var(--ridda-primary-color);
+}
+
+.footer-logo img {
+   height: 80px;
+   width: auto;
+   object-fit: contain;
+}
+
+.hero-area-shapes .hero-image img {
+   height: 100%;
+   width: 100%;
+   max-height: 530px;
+   object-fit: cover;
+}
+@media only screen and (max-width: 575px) {
+   .hero-area-shapes .hero-image img {
+      display: none;
+   }
+}
+.trusted-clients img {
+   object-fit: cover;
+}
+.counter-left-image img {
+   height: 100%;
+   width: 100%;
+   max-height: 530px;
+   object-fit: cover;
+}
+.about-area .container img {
+   max-height: 630px;
+   height: 100%;
+   width: 100%;
+   object-fit: cover;
+}
+.service-limeline-item .image img {
+   height: 370px;
+   width: 300px;
+   object-fit: cover;
+}
+@media only screen and (max-width: 767px) {
+   .service-limeline-item .image img {
+      height: 150px;
+   }
+}
+.work-process-item .image img {
+   height: 170px;
+   width: 270px;
+   object-fit: cover;
+}
+.project-item .image img {
+   max-height: 370px;
+   height: 100%;
+   object-fit: cover;
+}
+
+.team-active .slick-slide,
+.service-active .slick-slide {
+   margin-inline: 12px;
+}
+.service-two-item p {
+   display: -webkit-box;
+   -webkit-line-clamp: 3;
+   -webkit-box-orient: vertical;
+   overflow: hidden;
+}
+.services-area-detail .service-two-item {
+   margin-bottom: 0;
+}
+
+.contact-info-item .box {
+   position: relative;
+   padding-left: 70px;
+   min-height: 50px;
+}
+.contact-info-item .box .icon {
+   position: absolute;
+   left: 0;
+   top: 0;
+}
+.our-location iframe {
+   height: 400px;
+}
+
+.project-list-item .image img {
+   height: 100%;
+   width: 100%;
+   max-height: 430px;
+   width: 630px;
+   object-fit: cover;
+}
+.team-item.style-two .image img {
+   height: 315px;
+   width: 100%;
+   object-fit: cover;
+}
+
+.into-modal .modal-header {
+   background-color: var(--ridda-primary-color);
+}
+.into-modal .btn-close {
+   opacity: 1;
+}
+
+.blog-standard-item .image img {
+   max-height: 440px;
+   height: 100%;
+   width: 100%;
+   object-fit: cover;
+}
+
+.office-box {
+   columns: 2;
+   gap: 24px;
+}
+@media only screen and (max-width: 767px) {
+   .office-box {
+      columns: 1;
+      gap: 0;
+   }
+}
+.office-card li {
+   position: relative;
+   padding-left: 30px;
+}
+.office-card li i {
+   position: absolute;
+   top: 8px;
+   left: 0;
+}
+
+.mission-card {
+    -webkit-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition: 0.5s;
+    text-align: center;
+    border-radius: 7px;
+    background: #0d0d0d;
+    padding: 30px 20px 15px;
+    border: 1px solid var(--ridda-border-color);
+}
+.mission-card h6 {
+   font-size: 22px;
+   margin-block: 18px;
+}
+.mission-card img {
+   height: 150px;
+   width: 150px;
+   object-fit: contain;
+   background-color: #ffffff;
+}
+
+               
+.message-area-img {
+   position: static;
+   top: 100px;
+}
+.message-area-img img {
+   height: 500px;
+   width: 100%;
+   object-fit: cover;
+}
+
+.testimonial-item.style-two .author{
+   max-width: 100%;
+}
+.testimonial-item.style-two .author img{
+   height: 65px;
+   width: 65px;
+   object-fit: cover;
+}
+
+.widget-news li .image img {
+   height: 86px;
+   width: 100%;
+   object-fit: cover;
+}
