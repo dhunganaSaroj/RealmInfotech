@@ -148,8 +148,8 @@ include('includes/page-banner.php');
 
 
 <!-- mission Area start -->
-<section class="working-process-area bgc-black text-white rel z-1">
-   <div class="container bordered-x pt-60 rpt-60 pb-60 rpb-60">
+<section class="mission-area rel z-1">
+   <div class="container bordered-x rpt-60 pb-60 rpb-60">
       <div class="row justify-content-center">
          <div class="col-xl-7 col-lg-9 col-md-11">
             <div class="section-title mb-50 text-center" data-aos="fade-up" data-aos-duration="1500"
@@ -162,14 +162,14 @@ include('includes/page-banner.php');
       <div class="row gap-50 justify-content-center rel">
          <div class="col-lg-6">
             <div class="mission-card">
-               <img src="assets/images/about/mission.jpg" alt="">
+               <img src="assets/images/about/mission.png" alt="">
                <h6>Our Mission</h6>
                <p>To empower businesses through innovative technology solutions that drive growth, efficiency, and digital transformation. We are committed to delivering cutting-edge IT services that help our clients stay ahead in an ever-evolving digital landscape.</p>
             </div>
          </div>
          <div class="col-lg-6">
             <div class="mission-card">
-               <img src="assets/images/about/vision.jpg" alt="">
+               <img src="assets/images/about/binocular.png" alt="">
                <h6>Our Vision</h6>
                <p>To be the leading technology partner that transforms businesses globally, creating a future where technology seamlessly integrates with human potential to unlock unprecedented possibilities and sustainable growth.</p>
             </div>
@@ -194,109 +194,13 @@ include('includes/page-banner.php');
          </div>
       </div>
 
-      <div class="team-active">
-         <div class="" data-aos="flip-left" data-aos-duration="1500" data-aos-offset="50">
-            <div class="team-item style-two">
-               <div class="image">
-                  <img src="assets/images/team/team-two1.jpeg" alt="Team Member">
-                  <div class="social-style-one">
-                     <a href="#"><i class="fab fa-facebook-f"></i></a>
-                     <a href="#"><i class="fab fa-youtube"></i></a>
-                     <a href="#"><i class="fab fa-twitter"></i></a>
-                     <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                  </div>
-               </div>
-               <div class="content">
-                  <h5>Kenneth S. Brown</h5>
-                  <span class="designation">Ceo & Founder</span>
-               </div>
-            </div>
-         </div>
-         <div class="" data-aos="flip-left" data-aos-duration="1500" data-aos-offset="50">
-            <div class="team-item style-two">
-               <div class="image">
-                  <img src="https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg" alt="Team Member">
-                  <div class="social-style-one">
-                     <a href="#"><i class="fab fa-facebook-f"></i></a>
-                     <a href="#"><i class="fab fa-youtube"></i></a>
-                     <a href="#"><i class="fab fa-twitter"></i></a>
-                     <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                  </div>
-               </div>
-               <div class="content">
-                  <h5>Norman D. Hogan</h5>
-                  <span class="designation">Web Designer</span>
-               </div>
-            </div>
-         </div>
-         <div class="" data-aos="flip-left" data-aos-duration="1500" data-aos-offset="50">
-            <div class="team-item style-two">
-               <div class="image">
-                  <img src="https://images.pexels.com/photos/2589653/pexels-photo-2589653.jpeg" alt="Team Member">
-                  <div class="social-style-one">
-                     <a href="#"><i class="fab fa-facebook-f"></i></a>
-                     <a href="#"><i class="fab fa-youtube"></i></a>
-                     <a href="#"><i class="fab fa-twitter"></i></a>
-                     <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                  </div>
-               </div>
-               <div class="content">
-                  <h5>Mike L. Quattlebaum</h5>
-                  <span class="designation">Apps Developer</span>
-               </div>
-            </div>
-         </div>
-         <div class="" data-aos="flip-left" data-aos-duration="1500" data-aos-offset="50">
-            <div class="team-item style-two">
-               <div class="image">
-                  <img src="https://images.pexels.com/photos/6150523/pexels-photo-6150523.jpeg" alt="Team Member">
-                  <div class="social-style-one">
-                     <a href="#"><i class="fab fa-facebook-f"></i></a>
-                     <a href="#"><i class="fab fa-youtube"></i></a>
-                     <a href="#"><i class="fab fa-twitter"></i></a>
-                     <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                  </div>
-               </div>
-               <div class="content">
-                  <h5>Kenneth M. Smith</h5>
-                  <span class="designation">Graphics Designer</span>
-               </div>
-            </div>
-         </div>
-         <div class="" data-aos="flip-left" data-aos-duration="1500" data-aos-offset="50">
-            <div class="team-item style-two">
-               <div class="image">
-                  <img src="https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg" alt="Team Member">
-                  <div class="social-style-one">
-                     <a href="#"><i class="fab fa-facebook-f"></i></a>
-                     <a href="#"><i class="fab fa-youtube"></i></a>
-                     <a href="#"><i class="fab fa-twitter"></i></a>
-                     <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                  </div>
-               </div>
-               <div class="content">
-                  <h5>Norman D. Hogan</h5>
-                  <span class="designation">Web Designer</span>
-               </div>
-            </div>
-         </div>
-         <div class="" data-aos="flip-left" data-aos-duration="1500" data-aos-offset="50">
-            <div class="team-item style-two">
-               <div class="image">
-                  <img src="https://images.pexels.com/photos/2589653/pexels-photo-2589653.jpeg" alt="Team Member">
-                  <div class="social-style-one">
-                     <a href="#"><i class="fab fa-facebook-f"></i></a>
-                     <a href="#"><i class="fab fa-youtube"></i></a>
-                     <a href="#"><i class="fab fa-twitter"></i></a>
-                     <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                  </div>
-               </div>
-               <div class="content">
-                  <h5>Mike L. Quattlebaum</h5>
-                  <span class="designation">Apps Developer</span>
-               </div>
-            </div>
-         </div>
+      <?php include 'includes/team.php'; ?>
+
+
+      <div class="text-center">
+         <a href="team.php" class="theme-btn style-two mt-20" data-hover="View All Member">
+            <span>View All Member</span>
+         </a>
       </div>
    </div>
 </section>

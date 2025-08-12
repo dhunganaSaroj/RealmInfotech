@@ -174,12 +174,12 @@
 }
 
 .mission-card {
+   background: url(../../assets/images/background/counter-bg-with-dots.png) no-repeat center center / cover;
     -webkit-transition: 0.5s;
     -o-transition: 0.5s;
     transition: 0.5s;
     text-align: center;
     border-radius: 7px;
-    background: #0d0d0d;
     padding: 30px 20px 15px;
     border: 1px solid var(--ridda-border-color);
 }
@@ -188,10 +188,14 @@
    margin-block: 18px;
 }
 .mission-card img {
-   height: 150px;
-   width: 150px;
+   height: 100px;
+   width: 100px;
    object-fit: contain;
-   background-color: #ffffff;
+}
+.mission-card p {
+   font-size: 16px;
+   line-height: 1.6;
+   color: var(--ridda-heading-color);
 }
 
                
